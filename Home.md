@@ -4,13 +4,13 @@ Changelists
 
 Milestones
 * 0.0.X - Private Alpha ([Issue List](https://github.com/astruyk/Ares/milestones/0.0.1%20-%20Private%20Alpha%20Release))
-** For personal testing on the JTF2 public/private server during an op.
-** Ready for distribution to individuals if necessary, but not widespread.
-** Some features may be missing or need tweaking.
-** Priority to test for bugs and gather feedback on functionality.
+* * For personal testing on the JTF2 public/private server during an op.
+* * Ready for distribution to individuals if necessary, but not widespread.
+* * Some features may be missing or need tweaking.
+* * Priority to test for bugs and gather feedback on functionality.
 * 0.1.0 - Private Beta
-** Ready for distribution within the JTF2 group.
-** All core functionality is present and ready for wider testing.
+* * Ready for distribution within the JTF2 group.
+* * All core functionality is present and ready for wider testing.
 * 1.0.0 Public Release
-** Features are in and ready for public consumption.
+* * Features are in and ready for public consumption.
 ** Major bugs are not present.
