@@ -8,9 +8,9 @@ Milestones
   * Ready for distribution to individuals if necessary, but not widespread.
   * Some features may be missing or need tweaking.
   * Priority to test for bugs and gather feedback on functionality.
-* 0.1.0 - Private Beta
+* 0.1.0 - Private Beta ([Issue List](https://github.com/astruyk/Ares/milestones/0.1.0%20-%20Private%20Beta%20Release))
   * * Ready for distribution within the JTF2 group.
   * * All core functionality is present and ready for wider testing.
-* 1.0.0 Public Release
+* 1.0.0 Public Release ([Issue List](https://github.com/astruyk/Ares/milestones/1.0.0%20-%20Public%20Release))
   * * Features are in and ready for public consumption.
 ** Major bugs are not present.
