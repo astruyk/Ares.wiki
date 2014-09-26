@@ -2,6 +2,8 @@ The modules in Zeus add most of the new features. Normally the modules are selec
 
 A description of each feature and how it is to be used is shown below.
 
+[[_TOC_]]
+
 # AI Behaviours
 
 These modules cause AI units to perform some actions that normally would require micromanaging units or having a particular script built into the map. They can be used to perform common tasks quickly and consistently without requiring a lot of Zeus oversight.
