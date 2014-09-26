@@ -1,6 +1,8 @@
-Ares is an addon that is intended to supplement the existing Zeus functionality and add easy-to-use and useful additional functionality, as well as expanding on existing functionality that already exists.
+Ares is a mod aimed at augmenting the existing Zeus functionality, expanding the toolset and making it possible to create more compelling missions on the fly.
 
-Changelists
+The goal is to add simple useful functionality to Zeus without requiring any extra mods for users or running on the server. It is designed to run on dedicated servers in missions that may support JIP and respawn.
+
+Latest version: V.0.0.1 (Alpha)
 
 Milestones
 * 0.0.X - Private Alpha ([Issue List](https://github.com/astruyk/Ares/milestones/0.0.1%20-%20Private%20Alpha%20Release))
