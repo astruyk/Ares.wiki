@@ -1,10 +1,12 @@
-Ares includes a set of new compositions for use in your missions. To place them, simply go to the "Groups -> Empty" category and look for the 'Ares' section.
+Ares includes a set of new compositions that can quickly be placed anywhere in your missions.
 
-At the time of writing the menu looks like this:
+At the time of writing (V.0.0.1) the menu looks like this:
 
 ![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_Compositions_Menu.png)
 
 Note: New compositions may frequently be added, so this list is not intended to be comprehensive and only serves as a guide for the general types of compositions available.
+
+# Examples
 
 ## Observation Posts
 
