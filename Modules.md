@@ -41,7 +41,7 @@ All of the units in the group will leave their garrisoned positions and walk to 
 
 These modules affect the equipment of an already spawned unit or group.
 
-# Disable Thermals
+## Disable Thermals
 * Applies To: Vehicles
 * Affects: Single Unit
 
@@ -52,13 +52,13 @@ Disables the Thermal Imaging optics on the vehicle that the module is placed on.
 
 Disables the Thermal Imaging optics on the vehicle that the module is placed on.
 
-# Force Lights Auto
+## Force Lights Auto
 * Applies To: AI Units
 * Affects: Group
 
 Returns the group of units to their default flashlight state (i.e. only turning them on when in 'Combat' mode).
 
-# Force Lights On
+## Force Lights On
 * Applies To: AI Units
 * Affects: Group
 
@@ -68,7 +68,7 @@ Forces a group of units to turn on their flashlights even when they are not in '
 * Does not work on vehicles
 * If applied to units with laser pointers they will turn them on _if they are in combat_.
 
-# Force Lights Off
+## Force Lights Off
 * Applies To: AI Units
 * Affects: Group
 
@@ -77,7 +77,7 @@ Forces a group of units to turn off their flashlights even when they are in 'Com
 **Note:**
 * Does not work on vehicles
 
-# Remove NVG's
+## Remove NVG's
 * Applies To: AI Units
 * Affects: Group
 
