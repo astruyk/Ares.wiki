@@ -1,6 +1,6 @@
 Ares is a mod aimed expanding the tools available to Zeus so that it is possible to create more varied and compelling missions. The goal is to add simple, useful functionality to Zeus without requiring any extra mods running on other clients or the server. It is designed to work with dedicated servers which may be running JIP missions and missions with respawn.
 
-This mod uses code from other mods and game scripts. See [[Licenses]] for details.
+This mod uses code from other mods and game scripts. See the [[License]] page for details.
 
 # Latest version: V.0.0.1 (Alpha)
 * Download ([[Changelist|Changelists]])
