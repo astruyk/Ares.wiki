@@ -1,3 +1,6 @@
+# Latest version: V.0.0.1 (Alpha)
+* Download ([[Changelist|Changelists]])
+
 Ares is a mod aimed at augmenting the existing Zeus functionality and expanding the available toolset so that it is possible to create more compelling missions. The goal is to add simple useful functionality to Zeus without requiring any extra mods for users or running on the server. It is designed to run on dedicated servers in missions and supports JIP and respawn.
 
 # General Feature List
@@ -27,10 +30,3 @@ There are also a number of compositions made for easy placement in game:
 ![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_Compositions_Menu.png)
 
 More details on these are available from the [[Compositions]] wiki page.
-
-# Latest version: V.0.0.1 (Alpha)
-
-# Changelists
-
-* V.0.0.1 (Alpha)
-  * Initial Release
