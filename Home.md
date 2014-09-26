@@ -15,6 +15,8 @@ The goal is to add simple useful functionality to Zeus without requiring any ext
 
 # Using Ares
 
+**Note:** Only the player who is playing as Zues needs to run the @Ares mod. Other clients and the server do not need to run anything special.
+
 Most of the new functionality is available from the 'Modules' menu in zeus:
 
 ![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_Modules_Menus.jpg)
