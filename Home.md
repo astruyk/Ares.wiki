@@ -13,7 +13,7 @@ View the [[Changelists]]
   * Building search
   * Garrison
   * Flashlight and NVG use
-  * And [[much more ...|Modules]]
+  * And [[more ...|Modules]]
 * Added ability to teleport friendly players and to create teleporters to allow them to teleport themselves.
 * Ability to copy Zeus-placed structures to and from the clipboard for re-use between missions without requiring special knowledge.
 * Ability for Zeus to [[become invisible|Zeus Actions]] (and invincible) to help watch over players unseen
