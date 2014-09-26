@@ -3,7 +3,7 @@ Ares is a mod aimed at augmenting the existing Zeus functionality, expanding the
 The goal is to add simple useful functionality to Zeus without requiring any extra mods for users or running on the server. It is designed to run on dedicated servers in missions that may support JIP and respawn.
 
 General Feature List
-* Expanded composition list to include many more pre-created bases and obstacles for use in your missions.
+* Expanded [[compsition list|Compositions]] to include many more pre-created bases and obstacles for use in your missions.
 * Expanded AI functionality and utility scripts. For example:
   * Ability to make enemy (or friendly) AI units surrender
   * Building search
