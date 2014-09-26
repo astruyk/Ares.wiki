@@ -15,7 +15,7 @@ Ares is a mod aimed at augmenting the existing Zeus functionality and expanding 
 
 **Note:** Only the player who is playing as Zues needs to run the @Ares mod. Other clients and the server do not need to run anything special.
 
-Most of the new functionality is available from the 'Modules' menu in zeus:
+Most of the new functionality is available from the 'Modules' menu in zeus (new categories indicated by the Ares icon):
 
 ![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_Modules_Menus.jpg)
 
