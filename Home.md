@@ -6,7 +6,7 @@ This mod uses some code from other mods and game scripts. See the [[License]] pa
 
 # Latest version
 View the [[Changelists]]
-* Download [[Ares V.0.0.1 Alpha|https://github.com/astruyk/Ares/blob/master/releases/Ares_v_0_0_1.zip?raw=true]]
+* [[Download Ares V.0.0.1 Alpha|https://github.com/astruyk/Ares/blob/master/releases/Ares_v_0_0_1.zip?raw=true]]
 
 # General Feature List
 * New [[Compositions]] including many more pre-created bases and obstacles for use in your missions.
