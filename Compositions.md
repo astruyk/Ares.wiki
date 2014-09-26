@@ -1,6 +1,8 @@
 Ares includes a set of new compositions for use in your missions. To place them, simply go to the "Groups -> Empty" category and look for the 'Ares' section.
 
-Here are some examples of the existing compositions (new compositions will be added periodically, so this list is not comprehensive).
+At the time of writing the menu looks like this:
+
+Note: New compositions may frequently be added, so this list is not intended to be comprehensive and only serves as a guide for the general types of compositions available.
 
 ## Observation Posts
 
