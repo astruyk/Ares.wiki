@@ -105,7 +105,7 @@ Pastes a set of objects that were previously saved using the 'Copy Nearby' comma
 
 ## Save For Comp.
 
-Copies all objects within a 500m radius to the clipboard in a format that is appropriate for creating compositions in the mod.
+Copies all objects within a 500m radius to the clipboard in a format that is appropriate for creating compositions in a mod.
 
 **Note**
 * Typically this is primarily only a debug feature used for the mod creator. If you want to submit a composition for inclusion in Ares in the future, you will have to use this to generate the code in the right format.
