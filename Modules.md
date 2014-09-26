@@ -89,7 +89,7 @@ Removes the units NVG's and their laser pointers (if they have them) and replace
 
 # Save/Load
 
-These modules make it possible to save zeus-placed structures to and from the clipboard for re-use later. Typically the saved text will be pasted into a text file on the Zeus user's computer to be restored later.
+These modules make it possible to save zeus-placed structures to and from the clipboard for re-use later. Typically the saved text will be saved in a text file on the user's computer and pasted in later (or in a different mission).
 
 ## Copy Nearby
 
@@ -108,7 +108,7 @@ Pastes a set of objects that were previously saved using the 'Copy Nearby' comma
 Copies all objects within a 500m radius to the clipboard in a format that is appropriate for creating compositions in a mod.
 
 **Note**
-* Typically this is primarily only a debug feature used for the mod creator. If you want to submit a composition for inclusion in Ares in the future, you will have to use this to generate the code in the right format.
+* Typically this is primarily a debug feature used by the mod creator. If you want to submit a composition for inclusion in Ares in the future, you will have to use this to generate the code in the right format.
 
 # Teleport
 
