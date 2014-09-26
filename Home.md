@@ -40,5 +40,10 @@ More details on these are available from the [[Compositions]] wiki page.
 
 Please use the [[GitHub Issues|https://github.com/astruyk/Ares/issues]] section to report any known issues and to make suggestions. 
 
-# Old versions
-* Downloadable from the [[releases|https://github.com/astruyk/Ares/tree/master/releases]] folder.
+# Old Versions
+
+Legacy versions are downloadable from the [[releases|https://github.com/astruyk/Ares/tree/master/releases]] folder.
+
+# Pre-release Versions
+
+You can download the latest bleeding-edge version of the mod before an official release by grabbing the files [[Directly from the depot|https://github.com/astruyk/Ares/tree/master/bin/%40Ares]] or by building the source from this depot yourself. **Use these files at your own risk. They will often contain bugs and partially-implemented features.**
