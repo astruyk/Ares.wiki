@@ -4,6 +4,6 @@ This is especially useful when using radio mods like ACRE or TFR where you norma
 
 **Note:** AI units will not fire at Zeus while this is enabled, but you still may make footstep noises and fire your weapon, so be careful not to spoil the illusion.
 
-To become invisible simply choose the 'Go Invisible' option from your action menu. After that, to become visible again, simply choose the 'Become Visible' option to return to normal.
-
 ![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_Action_Go_Invisible.jpg) ![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_Action_Become_Visible.jpg)
+
+To become invisible simply choose the 'Go Invisible' option from your action menu. After that, to become visible again, simply choose the 'Become Visible' option to return to normal.
