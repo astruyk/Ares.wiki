@@ -1,6 +1,4 @@
-Ares is a mod aimed at augmenting the existing Zeus functionality, expanding the toolset and making it possible to create more compelling missions on the fly.
-
-The goal is to add simple useful functionality to Zeus without requiring any extra mods for users or running on the server. It is designed to run on dedicated servers in missions that may support JIP and respawn.
+Ares is a mod aimed at augmenting the existing Zeus functionality and expanding the available toolset so that it is possible to create more compelling missions. The goal is to add simple useful functionality to Zeus without requiring any extra mods for users or running on the server. It is designed to run on dedicated servers in missions and supports JIP and respawn.
 
 # General Feature List
 * Expanded [[compsition list|Compositions]] to include many more pre-created bases and obstacles for use in your missions.
