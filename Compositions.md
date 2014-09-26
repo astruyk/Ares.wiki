@@ -2,6 +2,8 @@ Ares includes a set of new compositions for use in your missions. To place them,
 
 At the time of writing the menu looks like this:
 
+![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_Compositions_Menu.png)
+
 Note: New compositions may frequently be added, so this list is not intended to be comprehensive and only serves as a guide for the general types of compositions available.
 
 ## Observation Posts
