@@ -2,7 +2,7 @@ Ares is a mod aimed at augmenting the existing Zeus functionality, expanding the
 
 The goal is to add simple useful functionality to Zeus without requiring any extra mods for users or running on the server. It is designed to run on dedicated servers in missions that may support JIP and respawn.
 
-General Feature List
+# General Feature List
 * Expanded [[compsition list|Compositions]] to include many more pre-created bases and obstacles for use in your missions.
 * Expanded AI functionality and utility scripts. For example:
   * Ability to make enemy (or friendly) AI units surrender
@@ -13,9 +13,23 @@ General Feature List
 * Added ability to teleport friendly players and to create teleporters to allow them to teleport themselves.
 * Ability to copy Zeus-placed structures to and from the clipboard (for easy copy-pasting between missions)
 
-Latest version: V.0.0.1 (Alpha)
+# Using Ares
 
-Changelists
+Most of the new functionality is available from the 'Modules' menu in zeus:
+
+![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_Modules_Menus.jpg)
+
+Check out the [[Modules]] wiki page for more details on how to use these modules.
+
+There are also a number of compositions made for easy placement in game:
+
+![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_Compositions_Menu.png)
+
+More details on these are available from the [[Compositions]] wiki page.
+
+# Latest version: V.0.0.1 (Alpha)
+
+# Changelists
 
 * V.0.0.1 (Alpha)
   * Initial Release
