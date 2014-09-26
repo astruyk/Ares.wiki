@@ -46,7 +46,8 @@ These modules affect the equipment of an already spawned unit or group.
 * Affects: Single Unit
 
 Disables the Thermal Imaging optics on the vehicle that the module is placed on.
-# Enable Thermals
+
+## Enable Thermals
 * Applies To: Vehicles
 * Affects: Single Unit
 
