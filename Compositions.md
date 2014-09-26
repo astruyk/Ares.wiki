@@ -29,10 +29,24 @@ This category contains small bases that represent lightly entrenched fighting po
 
 This category contains checkpoints to be placed on or around roads to provide interesting dynamic obstacles or objectives for players.
 
+### Checkpoint Alpha
+
+![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_Checkpoint_Alpha.png)
+
 ## Urban Roadblocks
 
 This category contains a number of improvised roadblocks, typically constructed from old vehicles, sandbags and wire. By combining these you can quickly block off approaches or provide improvised cover in urban areas.
 
+![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_Urban_Roadblocks.png)
+
 ## Misc
 
 Contains structures that don't fit well into another category or one-off items.
+
+### Sm. Open Ammo Dump
+
+![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_Small_Open_Ammo_Dump.png)
+
+### Sm. Camo Ammo Dump
+
+![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_Small_Ammo_Dump.png)
