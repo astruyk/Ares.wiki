@@ -13,7 +13,7 @@ Ares is a mod aimed at augmenting the existing Zeus functionality and expanding 
   * And [[more ...|Modules]]
 * Added ability to teleport friendly players and to create teleporters to allow them to teleport themselves.
 * Ability to copy Zeus-placed structures to and from the clipboard (for easy copy-pasting between missions)
-* Ability for Zeus to become invisible (and invincible) to follow players unseen
+* Ability for Zeus to [[become invisible|Zeus Actions]] (and invincible) to follow players unseen
 
 # Using Ares
 
