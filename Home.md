@@ -1,4 +1,4 @@
-Ares is a mod aimed at augmenting the existing Zeus functionality and expanding the available toolset so that it is possible to create more compelling missions. The goal is to add simple useful functionality to Zeus without requiring any extra mods for users or running on the server. It is designed to run on dedicated servers in missions and supports JIP and respawn.
+Ares is a mod aimed expanding the tools available to Zeus so that it is possible to create more varied and compelling missions. The goal is to add simple, useful functionality to Zeus without requiring any extra mods running on other clients or the server. It is designed to work with dedicated servers which may be running JIP missions and missions with respawn.
 
 # Latest version: V.0.0.1 (Alpha)
 * Download ([[Changelist|Changelists]])
