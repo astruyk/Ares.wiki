@@ -36,7 +36,7 @@ There are also a number of compositions made for easy placement in game:
 
 More details on these are available from the [[Compositions]] wiki page.
 
-# Help
+# Help / Bug Reporting
 
 Please use the [[GitHub Issues|https://github.com/astruyk/Ares/issues]] section to report any known issues and to make suggestions. 
 
