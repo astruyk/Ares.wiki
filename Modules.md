@@ -126,9 +126,9 @@ The following modules are pretty straightforward and teleport the indicated grou
 
 Creates a teleporter on the indicated position.
 
-Teleporters are special objects that can be used by players (using the action menu) to instantly warp back and forth between all of them. They are named 'Alpha', 'Bravo', 'Charlie', etc... in the order of their creation.
+Teleporters are special objects that can be used by players (using the action menu) to instantly warp back and forth. They are named 'Alpha', 'Bravo', 'Charlie', etc... in the order of their creation.
 
-To use a teleporter a player simply has to walk up to it and choose the 'Teleport to <name>' where <name> is the destination they want to travel to.
+To use a teleporter a player simply has to walk up to it and choose the 'Teleport to <name>' where <name> is the name of teleporter they want to travel to.
 
 ## Teleport Single Player
 
