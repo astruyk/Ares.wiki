@@ -2,9 +2,9 @@ Ares is a mod aimed expanding the tools available to Zeus so that it is possible
 
 This mod uses some code from other mods and game scripts. See the [[License]] page for details.
 
-# Latest version: V.0.0.1 (Alpha)
-Download ([[Changelist|Changelists]])
-* [[Ares V.0.0.1|https://github.com/astruyk/Ares/blob/master/releases/Ares_v_0_0_1.zip?raw=true]]
+# Latest version
+View the [[Changelists]]
+* Download [[Ares V.0.0.1 Alpha|https://github.com/astruyk/Ares/blob/master/releases/Ares_v_0_0_1.zip?raw=true]]
 
 # General Feature List
 * New [[Compositions]] including many more pre-created bases and obstacles for use in your missions.
@@ -37,3 +37,6 @@ More details on these are available from the [[Compositions]] wiki page.
 # Help
 
 Please use the [[GitHub Issues|https://github.com/astruyk/Ares/issues]] section to report any known issues and to make suggestions. 
+
+# Old versions
+* Downloadable from the [[releases|https://github.com/astruyk/Ares/tree/master/releases]] folder.
