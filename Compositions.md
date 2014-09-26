@@ -10,8 +10,19 @@ Note: New compositions may frequently be added, so this list is not intended to 
 
 This category contains small bases that represent lightly entrenched fighting positions or monitoring outposts.
 
+### Small OP Alpha
+
+![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_Small_OP_Alpha.png)
+
+### Med. OP Alpha
+
 ![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_OP_Alpha.png)
+
+### Med. OP Bravo
+
 ![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_OP_Bravo.png)
+
+### SM. Field Command
 ![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_Field_Command_Post.png)
 
 ## Checkpoints
