@@ -7,7 +7,7 @@ Ares is designed to work with dedicated servers which may be running missions th
 This mod uses some code from other mods and game scripts. See the [[License]] page for details.
 
 # Latest version
-* [[Download Ares V.0.0.1 Alpha|https://github.com/astruyk/Ares/blob/master/releases/Ares_v_0_0_1.zip?raw=true]] (or view the [[changelist|Changelists]])
+* [[Download Ares V.0.0.2 Alpha|https://github.com/astruyk/Ares/blob/master/releases/Ares_V_0_0_2.zip]] (or view the [[changelist|Changelists]])
 
 # General Feature List
 * New [[Compositions]] including many more pre-created bases and obstacles for use in your missions.
