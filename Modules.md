@@ -37,6 +37,12 @@ The selected unit will leave his group, join the civilian side, shoulder his wea
 
 All of the units in the group will leave their garrisoned positions and walk to a point outside the building they were garrisoning. Until they complete this action they may not respond to normal waypoints.
 
+# Arsenal
+
+This section allows you to add or modify arsenal layouts for containers as well as providing some pre-configured arsenal objects. You can also paste Arsenal loadouts from one container to another (or from a container to a vehicle or other object).
+
+**TODO** - Expand this section.
+
 # Equipment
 
 These modules affect the equipment of an already spawned unit or group.
