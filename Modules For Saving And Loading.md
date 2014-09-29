@@ -1,5 +1,3 @@
-# Save/Load
-
 These modules make it possible to save zeus-placed structures to and from the clipboard for re-use later. Typically the saved text will be saved in a text file on the user's computer and pasted in later (or in a different mission).
 
 ## Copy Nearby
