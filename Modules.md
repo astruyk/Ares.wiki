@@ -2,6 +2,9 @@ The modules in Zeus add most of the new features. Normally the modules are selec
 
 The modules list is broken up into seperate sections by category:
 * [[Modules For AI Behaviours]]
+* [[Modules For Arsenal]]
+* [[Modules For Save/Load]]
+* [[Modules For Teleport]]
 
 # Arsenal
 
