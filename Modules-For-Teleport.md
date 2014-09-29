@@ -1,5 +1,3 @@
-# Teleport
-
 These modules allow Zeus to teleport player units around the map.
 
 The following modules are pretty straightforward and teleport the indicated groups:
