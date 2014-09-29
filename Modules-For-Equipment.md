@@ -1,5 +1,3 @@
-# Equipment
-
 These modules affect the equipment of an already spawned unit or group.
 
 ## Disable Thermals
