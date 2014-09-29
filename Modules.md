@@ -3,64 +3,13 @@ The modules in Zeus add most of the new features. Normally the modules are selec
 The modules list is broken up into seperate sections by category:
 * [[Modules For AI Behaviours]]
 * [[Modules For Arsenal]]
+* [[Modules For Equipment]]
 * [[Modules For Save/Load]]
 * [[Modules For Teleport]]
 
-# Arsenal
 
-This section allows you to add or modify arsenal layouts for containers as well as providing some pre-configured arsenal objects. You can also paste Arsenal loadouts from one container to another (or from a container to a vehicle or other object).
 
-**TODO** - Expand this section.
 
-# Equipment
-
-These modules affect the equipment of an already spawned unit or group.
-
-## Disable Thermals
-* Applies To: Vehicles
-* Affects: Single Unit
-
-Disables the Thermal Imaging optics on the vehicle that the module is placed on.
-
-## Enable Thermals
-* Applies To: Vehicles
-* Affects: Single Unit
-
-Disables the Thermal Imaging optics on the vehicle that the module is placed on.
-
-## Force Lights Auto
-* Applies To: AI Units
-* Affects: Group
-
-Returns the group of units to their default flashlight state (i.e. only turning them on when in 'Combat' mode).
-
-## Force Lights On
-* Applies To: AI Units
-* Affects: Group
-
-Forces a group of units to turn on their flashlights even when they are not in 'Combat' mode.
-
-**Note:**
-* Does not work on vehicles
-* If applied to units with laser pointers they will turn them on _if they are in combat_.
-
-## Force Lights Off
-* Applies To: AI Units
-* Affects: Group
-
-Forces a group of units to turn off their flashlights even when they are in 'Combat' mode.
-
-**Note:**
-* Does not work on vehicles
-
-## Remove NVG's
-* Applies To: AI Units
-* Affects: Group
-
-Removes the units NVG's and their laser pointers (if they have them) and replaces them with flashlights.
-
-**Note**:
-* By default units will only turn on their flashlights when in the 'Combat' stance. You can use the 'Force Lights' modules to override this behaviour.
 
 # Save/Load
 
