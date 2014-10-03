@@ -1,4 +1,4 @@
-![Logo](https://github.com/astruyk/Ares/blob/master/images/Ares_Web_Logo.png)
+![Logo](https://raw.githubusercontent.com/astruyk/Ares/master/wiki/images/Ares_Web_Logo.png)
 
 Ares is a mod aimed expanding the tools available to Zeus so that it is possible to create more varied and compelling missions. The goal is to add simple useful functionality to Zeus without requiring any extra mods running on other clients or the server.
 
