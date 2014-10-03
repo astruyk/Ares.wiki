@@ -19,3 +19,7 @@ To use a teleporter a player simply has to walk up to it and choose the 'Telepor
 ## Teleport Single Player
 
 Teleports the selected player to the nearest teleporter. Requires at least one teleporter to exist.
+
+## Teleport Group
+
+Teleports the selected player and all other members of their group to the nearest teleporter. Requiest at least one teleporter to exist.
