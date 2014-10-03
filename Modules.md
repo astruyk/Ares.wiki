@@ -6,3 +6,4 @@ The modules list is broken up into seperate sections by category:
 * [[Modules For Equipment]]
 * [[Modules For Saving And Loading]]
 * [[Modules For Teleport]]
+* [[Modules For Reinforcements]]
