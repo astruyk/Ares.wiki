@@ -9,7 +9,7 @@ This mod uses some code from other mods and game scripts. See the [[License]] pa
 # Latest version
 * [[Download Ares V.0.1.1 Beta|https://github.com/astruyk/Ares/blob/master/releases/Ares_v_0_1_1.zip?raw=true]] ([[Changelist|Changelists]])
 
-_Note for Admins_: During development (until public release) this mod is signed with a generic key. The key will change after release to a version-specific one in order to make it possible to require/exclude specific versions of the mod. At that point the generic key should be removed from your server's.
+_Note for Admins_: During development (until public release) this mod is signed with a generic key. The key will change after release to a version-specific one in order to make it possible to require/exclude specific versions of the mod. At that point the generic key should be removed from your server.
 
 # General Feature List
 * New [[Compositions]] including many more pre-created bases and obstacles for use in your missions.
