@@ -1,3 +1,12 @@
+# V.0.1.0 - BETA
+ * Add 'Reinforcements' module. 
+ * Fix backpacks not being removed when clearing inventory for Arsenal
+ * Fix pasting not working in MP (Affected Save/Load as well as Arsenal functions)
+ * Added the ability to paste saved objects into their original objects (instead of just relative to the cursor)
+ * Fixed issue where zeus teleporting himself would show the 'You are being teleported' message (was redundant)
+ * Added module to 'Save/Load' for Zeus to add all objects in the map to curator
+ * Added ability to teleport a group
+
 # V.0.0.2
 * Added Arsenal functions.
 
