@@ -20,15 +20,14 @@ Pastes a set of objects that were previously saved into their original positions
 
 Note: Make sure there is nothing in their original positions before using this!
 
-## Save For Comp.
-
-Copies all objects within a 500m radius to the clipboard in a format that is appropriate for creating compositions in a mod. Mostly for debugging purposes.
-
-**Note**
-* Typically this is primarily a debug feature used by the mod creator. If you want to submit a composition for inclusion in Ares in the future, you will have to use this to generate the code in the right format.
-
 ## Add All Objects To Zeus
 
 Goes through the objects on the map and gives Zeus control of everything it can.
 
 Use with caution if you're doing things in pre-generated maps!
+
+# Converting Saved Data To Composition Format
+
+You can use the following script to convert saved layout info into a format that is compatible with Addon cfgGroups entries for adding compositions to a mod (you'll have to save it locally to use):
+
+https://github.com/astruyk/Ares/blob/master/wiki/ConvertSavedClipboardDataToComposition.html
