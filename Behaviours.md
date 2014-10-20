@@ -4,7 +4,7 @@ These modules cause AI units to perform some actions that normally would require
 
 Three modules are available to make AI controlled artillery units fire at fixed positions on the map. Both manned mortar tubes and artillery vehicles can be controlled.
 
-A typical procedure to fire the artillery would look like:
+A typical procedure to fire the artillery would be to do something like:
 * Place down some artillery targets that you want artillery units to fire at.
 * Drop a "Fire Artillery" module on the unit that should fire
 * Choose the options for the fire mission and press 'OK'
