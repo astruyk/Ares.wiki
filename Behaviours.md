@@ -6,8 +6,9 @@ Three modules are available to make AI controlled artillery units fire at fixed 
 
 A typical usage would be something like:
 * Place down some artillery targets that you want artillery units to fire at.
-* Drop a "Fire Artillery" module on the unit that should fire
-* Choose the options for the fire mission and press 'OK'
+* Drop a "Fire Artillery" module on the unit that should do the shooting.
+* Choose the options for the fire mission and press 'OK'.
+* Watch the carnage.
 
 ### Create Artillery Target
 * Applies to: None
