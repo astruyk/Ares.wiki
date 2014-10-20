@@ -1,5 +1,29 @@
 These modules cause AI units to perform some actions that normally would require micromanaging units or having a particular script built into the map. They can be used to perform common tasks quickly and consistently without requiring a lot of Zeus oversight.
 
+## Artillery
+
+Three modules are available to give zeus some shortcuts to manually perform some actions with AI controlled artillery units (both fixed mortars and artillery vehicles are affected).
+
+### Create Artillery Target
+* Applies to: None
+* Affects: None
+
+Creates an artillery target for a unit to shoot at. The target will be visible on the map only to Zeus.
+
+### Fire Artillery
+* Applies to: AI units
+* Affects: Single Unit
+
+This module causes the artillery unit to try to fire an artillery round at a created artillery target. Before firing Zeus is able to choose the following parameters:
+* Ammunition Type
+  * All of the available ammunition types in the vehicle are listed.
+* Rounds
+  * The number of rounds to fire at the target.
+* Choose Target
+  * Random - The unit will randomly choose which artillery target to fire at.
+  * Nearest - The unit will fire at the artillery target that is closest to its current position.
+  * Furthest - The unit will fire at the artillery target that is furthest from its current position.
+
 ## Garrison Building
 * Applies To: AI Units
 * Affects: Group
