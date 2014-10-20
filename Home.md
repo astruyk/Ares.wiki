@@ -41,7 +41,9 @@ More details on these are available from the [[Compositions]] wiki page.
 
 # Help / Bug Reporting
 
-Please use the [[GitHub Issues|https://github.com/astruyk/Ares/issues]] section to report any known issues and to make suggestions. 
+Please use the [[GitHub Issues|https://github.com/astruyk/Ares/issues]] section to report any known issues and to make suggestions.
+
+When making bug reports please try to provide detailed repro steps and be sure to mention what kind of server you're running on (single player, local multiplayer, dedicated multiplayer). This helps us spend less time trying to reproduce issues and more time actually fixing things.
 
 # Old Versions
 
