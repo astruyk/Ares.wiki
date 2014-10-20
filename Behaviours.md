@@ -2,7 +2,12 @@ These modules cause AI units to perform some actions that normally would require
 
 ## Artillery
 
-Three modules are available to give zeus some shortcuts to manually perform some actions with AI controlled artillery units (both fixed mortars and artillery vehicles are affected).
+Three modules are available to make AI controlled artillery units fire at fixed positions on the map. Both manned mortar tubes and artillery vehicles can be controlled.
+
+A typical procedure to fire the artillery would look like:
+* Place down some artillery targets that you want artillery units to fire at.
+* Drop a "Fire Artillery" module on the unit that should fire
+* Choose the options for the fire mission and press 'OK'
 
 ### Create Artillery Target
 * Applies to: None
