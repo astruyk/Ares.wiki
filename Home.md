@@ -23,6 +23,7 @@ _Note for Admins_: During development (until public release) all versions of thi
   * And more...
 * Added ability to teleport friendly players and to create teleporters to allow them to move themselves between specific points in the mission (great for JIP players).
 * Ability to save and load your own Zeus-placed structures via clipboard for re-use between missions
+* Ability to save and load your custom Arsenal ammobox loadouts via the clipboard for re-use between missions
 * Ability for Zeus to [[become invisible|Zeus Actions]] (and invincible) to watch over players unseen.
 * Easy-to-use reinforcements (or attackers) that get to the battlefield on their own transport
 * Full compatibility with Dedicated servers and JIP missions
