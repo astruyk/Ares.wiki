@@ -20,7 +20,7 @@ _Note for Admins_: During development (until public release) all versions of thi
   * Controlling flashlight and NVG use
   * Firing artillery
   * Generating patrol routes
-  * And [[more ...|Modules]]
+  * And more...
 * Added ability to teleport friendly players and to create teleporters to allow them to move themselves between specific points in the mission (great for JIP players).
 * Ability to save and load your own Zeus-placed structures via clipboard for re-use between missions
 * Ability for Zeus to [[become invisible|Zeus Actions]] (and invincible) to watch over players unseen.
@@ -29,6 +29,8 @@ _Note for Admins_: During development (until public release) all versions of thi
 * Ability to add custom mission-specific spawns which can be placed and controlled through Zeus
 * No other mods required. Everything is done with vanilla ARMA commands.
 * And more...
+
+And much more! See the full list of modules [[here|Modules]].
 
 # Using Ares
 
