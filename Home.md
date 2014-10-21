@@ -41,7 +41,7 @@ Most of the new functionality is available from the 'Modules' menu in Zeus (new 
 
 ![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_Modules_Menus.jpg)
 
-Check out the [[Modules]] wiki page for more details on how to use these modules.
+Check out the [[Modules]] wiki page for more details on how to use the specific features found here.
 
 There are also a number of compositions made for easy placement in game:
 
@@ -54,6 +54,8 @@ More details on these are available from the [[Compositions]] wiki page.
 Please use the [[GitHub Issues|https://github.com/astruyk/Ares/issues]] section to report any known issues and to make suggestions.
 
 When making bug reports please try to provide detailed repro steps and be sure to mention what kind of server you're running on (single player, local multiplayer, dedicated multiplayer). This helps us spend less time trying to reproduce issues and more time actually fixing things.
+
+The roadmap for Ares is also tracked via [[milestones|https://github.com/astruyk/Ares/milestones]] on the issue tracker. Keep in mind things are often in flux and subject to change.
 
 # Old Versions
 
