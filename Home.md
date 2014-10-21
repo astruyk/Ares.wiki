@@ -11,17 +11,24 @@ This mod uses some code from other mods and game scripts. See the [[License]] pa
 
 _Note for Admins_: During development (until public release) all versions of this mod will be signed with the same key. After release each Ares version will will be signed with a different key in order to make it possible to require/exclude specific versions of the mod. At that point the generic key should be removed from your server.
 
-# General Feature List
-* New [[Compositions]] including many more pre-created bases and obstacles for use in your missions.
-* Expanded AI functionality and utility scripts. Including:
+# Quick Feature List
+* New [[Compositions]] introducing many more pre-created bases and obstacles for use in your missions.
+* Expanded control over unit behaviours and equipment including:
   * Ability to make enemy (or friendly) AI units surrender
-  * Building search
-  * Garrison
-  * Flashlight and NVG use
+  * Building searching
+  * Garrisoning buildings
+  * Controlling flashlight and NVG use
+  * Firing artillery
+  * Generating patrol routes
   * And [[more ...|Modules]]
-* Added ability to teleport friendly players and to create teleporters to allow them to teleport themselves.
-* Ability to copy Zeus-placed structures to and from the clipboard for re-use between missions without requiring special knowledge.
-* Ability for Zeus to [[become invisible|Zeus Actions]] (and invincible) to help watch over players unseen
+* Added ability to teleport friendly players and to create teleporters to allow them to move themselves between specific points in the mission (great for JIP players).
+* Ability to save and load your own Zeus-placed structures via clipboard for re-use between missions
+* Ability for Zeus to [[become invisible|Zeus Actions]] (and invincible) to watch over players unseen.
+* Easy-to-use reinforcements (or attackers) that get to the battlefield on their own transport
+* Full compatibility with Dedicated servers and JIP missions
+* Ability to add custom mission-specific spawns which can be placed and controlled through Zeus
+* No other mods required. Everything is done with vanilla ARMA commands.
+* And more...
 
 # Using Ares
 
