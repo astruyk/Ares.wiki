@@ -30,6 +30,9 @@ This module causes the artillery unit to try to fire an artillery round at a cre
   * Nearest - The unit will fire at the artillery target that is closest to its current position.
   * Furthest - The unit will fire at the artillery target that is furthest from its current position.
 
+**Note**
+* Fired shots do not queue up. Dropping a new 'Fire Artillery' module on a unit before they have completed the previous salvo will interrupt their firing and start the new salvo immediately.
+
 # Garrison Building
 * Applies To: AI Units
 * Affects: Group
