@@ -1,6 +1,6 @@
 This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-nc-sa/4.0/.
 
-Ares integrates code from the following mods or scripts:
+Ares integrates code, or contains code based on, the following mods or scripts:
 * Curator Presets Mod (by Chessmaster)
     * https://github.com/chessmaster42/curatorPresets
 * Infantry Occupy House (by Zenophon)
