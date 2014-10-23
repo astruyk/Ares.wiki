@@ -1,6 +1,6 @@
 This section allows you to add or modify arsenal layouts for containers as well as providing some pre-configured arsenal objects. You can also paste Arsenal loadouts from one container to another (or from a container to a vehicle or other object).
 
-**V.1.0.0 Tutorial Video**: [Here](https://www.youtube.com/watch?v=4bsgxuYlGSU&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=1)
+[Tutorial Video](https://www.youtube.com/watch?v=4bsgxuYlGSU&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=1)
 
 # Copy to Clipboard
 * Usable On: Any object that contains virtual (Arsenal) items already - including the default ammo boxes.
