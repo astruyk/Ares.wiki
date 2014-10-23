@@ -48,6 +48,12 @@ All of the units in the group will instantly be teleported into the nearest buil
 
 All of the units in the group will move towards the nearest building and begin to search through all of the positions in it. They will move individually (not as a group or with stacking). If the group is large enough, the group leader will wait outside for the group to complete the search. Once the search is complete the units will return to the leader's position outside the building.
 
+# Search & Garrison Building
+* Applies To: AI Units
+* Affects: Group
+
+All of the units in the group will move towards the nearest building and begin to search through it in the same manner as the 'Search Building' command. However, once the search is complete they will remain in position inside the building. They can later be told to leave using the 'Un-Garrison' command.
+
 # Surrender Unit
 * Applies To: AI Units
 * Affects: Single Unit
