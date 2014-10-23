@@ -15,7 +15,7 @@ Takes Arsenal data that was previously copied to the clipboard and adds the item
 
 # Paste & Combine
 * Usable On: Any non-player editable object (Vehicles, Static objects, etc...)
-Affects: Only the object placed.
+* Affects: Only the object placed.
 
 Takes Arsenal data that was previously copied to the clipboard and adds the items from it the object on which this module is placed. Any existing items in the object already will be preserved.
 
