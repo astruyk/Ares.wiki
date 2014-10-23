@@ -60,3 +60,12 @@ The selected unit will leave his group, join the civilian side, shoulder his wea
 * Affects: Group
 
 All of the units in the group will leave their garrisoned positions and walk to a point outside the building they were garrisoning. Until they complete this action they may not respond to normal waypoints.
+
+# Land Helicopter
+* Applies To: Helicopter AI Units
+* Affects: Single Unit
+
+Causes the helicopter to immediately attempt to land and shut down the engine.
+
+**Note**
+* The helicopter may take off again if it receives other orders (from its group or because it's own internal AI decides it is in danger).
