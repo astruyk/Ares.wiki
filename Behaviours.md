@@ -55,7 +55,7 @@ All of the units in the group will move towards the nearest building and begin t
 The selected unit will leave his group, join the civilian side, shoulder his weapon and surrender by placing his hands behind his head. If a player gets close enough they will see an action to 'Secure' the unit. A secured unit will have his weapon removed and will sit on the ground.
 
 **Note**:
-* Units that are surrendered but not secured will not be controllable by Zeus (i.e. you can only look around but cannot move the unit).
+* Units that are surrendered but not secured are limited in what they can do when remote controlled by Zeus (i.e. you can only look around but cannot move the unit).
 * Zeus can manually secure the unit by dropping the 'Surrender' module on him a second time. This will make a unit controllable again.
 
 # Un-Garrison
