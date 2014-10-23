@@ -1,5 +1,7 @@
 This section allows you to add or modify arsenal layouts for containers as well as providing some pre-configured arsenal objects. You can also paste Arsenal loadouts from one container to another (or from a container to a vehicle or other object).
 
+< iframe title="YouTube video player" width="480" height="390" src="http://www.youtube.com/watch?v=4bsgxuYlGSU?autoplay=1" frameborder="0" allowfullscreen>< /iframe>
+
 # Copy to Clipboard
 
 When placed on an object that has an arsenal loadout defined (whether from Ares or by editing a normal Zeus ammobox) this module will copy the information about the objects within to the clipboard. You can then save the data in a text file for later, or use it to immediately paste onto a new object.
