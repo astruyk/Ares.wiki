@@ -36,5 +36,3 @@ Once you place the 'Spawn Units' module you will be shown a dialog. From here yo
 * Vehicle Behaviour - Determines how the transport unit will react after dropping off troops.
 * Vehicle LZ - Determines how the transport will choose the LZ
 * Unit RP - Determines how the unit will choose an RP
-
-Note: Due to [[Issue #48|https://github.com/astruyk/Ares/issues/48]] it is not currently possible to move LZ's or RP's after they have been placed. In the meantime, you will have to delete and re-create any LZ's or RP's you wish to move.
