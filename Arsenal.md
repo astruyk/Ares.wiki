@@ -25,16 +25,16 @@ Takes Arsenal data that was previously copied to the clipboard and adds the item
 Adds a preconfigured ammo box with some basic NATO-specific weapons, items, and uniform options in it. Heavy weapons, specialist weapons, and specialist items will need to be added manually afterwards.
 
 # Create Basic CSAT
-Usable On: Empty Terrain
+* Usable On: Empty Terrain
 
 Adds a preconfigured ammo box with some basic CSAT-specific weapons, items, and uniform options in it. Heavy weapons, specialist weapons, and specialist items will need to be added manually afterwards.
 
 # Create Basic AAF
-Usable On: Empty Terrain
+* Usable On: Empty Terrain
 
 Adds a preconfigured ammo box with some basic AAF-specific weapons, items, and uniform options in it. Heavy weapons, specialist weapons, and specialist items will need to be added manually afterwards.
 
 # Create Basic Guerilla
-Usable On: Empty Terrain
+* Usable On: Empty Terrain
 
 Adds a preconfigured ammo box with some basic weapons, items, and uniform options from multiple sides. Heavy weapons, specialist weapons, and specialist items will need to be added manually afterwards.
