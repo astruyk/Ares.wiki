@@ -10,13 +10,13 @@ A typical usage would be something like:
 * Choose the options for the fire mission and press 'OK'.
 * Watch the carnage.
 
-#### Create Artillery Target
+## Create Artillery Target
 * Applies to: None
 * Affects: None
 
 Creates an artillery target for a unit to shoot at. The target will be visible on the map only to Zeus.
 
-#### Fire Artillery
+## Fire Artillery
 * Applies to: AI units
 * Affects: Single Unit
 
