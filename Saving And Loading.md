@@ -14,9 +14,13 @@ The location where this module is dropped determines the anchor point when pasti
 
 Pastes a set of objects that were previously saved into a new position on the map. The objects are then editable using normal Zeus tools.
 
+This is most frequently used to place your own custom object sets in new places on the map.
+
 # Paste At Original Position
 
 Pastes a set of objects that were previously saved into their original positions on the map, regardless of where this module is dropped. The objects are then editable using normal Zeus tools.
+
+This is most frequently used if you want to save and load a complicated base that is specifically tailored for a particular location on the map.
 
 Note: Make sure there is nothing in their original positions before using this!
 
