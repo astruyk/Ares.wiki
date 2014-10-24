@@ -33,6 +33,18 @@ Once you place the 'Spawn Units' module you will be shown a dialog. From here yo
   * APC's & Heavy Troop Transports - Heavily armed and armored transports that carry a small number of troops.
   * Unarmed Aircraft - Unarmed helicopters that carry a small number of troops.
   * Light Armed Aircraft - Armed helicopters (typically with fixed forward-firing weapons) that carry a small number of troops.
+  * Unarmed Boats - Unarmed boats that carry a small number of troops.
+  * Armed Boats - Armed boats that carry a medium number of troops.
 * Vehicle Behaviour - Determines how the transport unit will react after dropping off troops.
+  * RTB and Despawn - The vehicle will return to it's spawn point and then be deleted.
+  * Stay at LZ - The vehicle will stay halted at the LZ until Zeus gives it new orders
 * Vehicle LZ - Determines how the transport will choose the LZ
+  * Random - The LZ will be chosen randomly
+  * Nearest - The LZ closest to the spawn point will be chosen
+  * Farthest - The LZ farthest from the spawn point will be chosen
+  * Least Used - The LZ that has had the least number of units head to it already will be chosen
 * Unit RP - Determines how the unit will choose an RP
+  * Random - The RP will be chosen randomly
+  * Nearest - The RP closest to the LZ will be chosen
+  * Farthest - The RP farthest from the LZ will be chosen
+  * Least Used - The RP that has had the least number of units head to it already will be chosen
