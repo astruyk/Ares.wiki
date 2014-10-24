@@ -1,6 +1,6 @@
 There are some extra scripts provided to help with some advanced tasks when using Zeus. 
 
-# Creating Custom Map Objects
+# Creating Custom Mission Objects
 
 Ares provides some functionality for mission makers to add custom commands to Ares to allow Zeus units to perform special tasks by defining a name and a block of code to be executed. The block of code can be anything, and since it is part of the mission file itself it can be used to interact with objects that Ares might not normally know about.
 
