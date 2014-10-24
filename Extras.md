@@ -39,7 +39,7 @@ Note: This doesn't add full Zeus support for CAF_AG units, it simply allows you 
 
 # Converting copied object positions to Composition class formats
 
-A javascript function is provided in the `  ` file in the 'extras' folder.
+A javascript function is provided in the `ConvertSavedClipboardDataToComposition.html` file in the 'extras' folder.
 
 Opening this file in your browser will present you with two text boxes. The data generated when using the Save/Load "Copy To Clipboard" module can be pasted in the upper box. When the button is pressed the same object configuration is generated in a format that is appropriate for use in a CfgGroups classes to define custom compositions.
 
