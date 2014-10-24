@@ -9,3 +9,5 @@ The modules list is broken up into seperate sections by category:
 * [[Spawn]]
 * [[Teleport]]
 * [[Util]]
+
+There are also some helpfull scripts intended for advanced users and mission makers available in the [[Extras]] section.
