@@ -8,4 +8,4 @@ Mission makers can define special blocks of code in their mission files that add
 
 The behaviour and meaning of each option is entirely dependent on the mission maker.
 
-See [[Extras]] for more information on how to define new custom mission objects.
+See the [[Extras]] page for more information on how to define new custom mission objects.
