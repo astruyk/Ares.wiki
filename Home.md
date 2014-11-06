@@ -9,17 +9,6 @@ This mod uses some code from other mods and game scripts. See the [[License]] pa
 # Latest version
 * [[Download Ares V.1.0.0|https://github.com/astruyk/Ares/blob/master/releases/@Ares_V_1_0_0.zip?raw=true]] ([[Changelist|Changelists]])
 
-# Version 1.0.0 Module Videos
-
-Quick videos of how to use the modules included in 1.0.0.
-* [Arsenal](https://www.youtube.com/watch?v=4bsgxuYlGSU&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=1)
-* [Reinforcements](https://www.youtube.com/watch?v=Zif3J7qwhTY&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=2)
-* [Utils](https://www.youtube.com/watch?v=ZLEC3aDTXKo&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=3)
-* [Behaviours](https://www.youtube.com/watch?v=UrmLMrnQqPM&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=4)
-* [Save and Load](https://www.youtube.com/watch?v=Bud_spEwjEQ&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=5)
-* [Equipment](https://www.youtube.com/watch?v=3DrNWgCyAZs&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=6)
-* [Teleport](https://www.youtube.com/watch?v=mwmDTFp0gWo&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=7)
-
 # Quick Feature List
 * New [[Compositions]] introducing many more pre-created bases and obstacles for use in your missions.
 * Expanded control over unit behaviours and equipment including:
@@ -40,9 +29,18 @@ Quick videos of how to use the modules included in 1.0.0.
 * No other mods required. Everything is done with vanilla ARMA commands.
 * And more...
 
-And much more! See the full list of modules [[here|Modules]].
+See the full list of modules [[here|Modules]].
 
 # Using Ares
+
+Quick videos of how to use the modules included in 1.0.0.
+* [Arsenal](https://www.youtube.com/watch?v=4bsgxuYlGSU&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=1)
+* [Reinforcements](https://www.youtube.com/watch?v=Zif3J7qwhTY&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=2)
+* [Utils](https://www.youtube.com/watch?v=ZLEC3aDTXKo&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=3)
+* [Behaviours](https://www.youtube.com/watch?v=UrmLMrnQqPM&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=4)
+* [Save and Load](https://www.youtube.com/watch?v=Bud_spEwjEQ&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=5)
+* [Equipment](https://www.youtube.com/watch?v=3DrNWgCyAZs&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=6)
+* [Teleport](https://www.youtube.com/watch?v=mwmDTFp0gWo&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=7)
 
 **Note:** Only the player who is playing as Zeus needs to run the @Ares mod. Other clients and the server do not need to run anything special.
 
