@@ -13,6 +13,7 @@ Ares is also featured on:
 * [Official BIS Release Thread](http://forums.bistudio.com/showthread.php?185254-Ares-Modules-expanding-Zeus-functionality-Release-Thread)
 * [Armaholic](http://www.armaholic.com/page.php?id=27286)
 * And available from [PlayWithSix](http://play.withsix.com/) by searching for '@Ares'
+
 # Quick Feature List
 * New [[Compositions]] introducing many more pre-created bases and obstacles for use in your missions.
 * Expanded control over unit behaviours and equipment including:
