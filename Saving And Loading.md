@@ -16,6 +16,8 @@ Pastes a set of objects that were previously saved into a new position on the ma
 
 This is most frequently used to place your own custom object sets in new places on the map.
 
+Note: Objects will currently retain their exact positioning relative to eachother from when they were copied. It may be necessary to tweak the appearance of some objects based on their new position because of things like static objects or terrain.
+
 # Paste At Original Position
 
 Pastes a set of objects that were previously saved into their original positions on the map, regardless of where this module is dropped. The objects are then editable using normal Zeus tools.
