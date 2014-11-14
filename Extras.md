@@ -26,7 +26,7 @@ The blocks of code that are executed can be anything, but should return an objec
 
 A more practical example would be to use the modules to spawn custom-skinned helicopters where the skins are included in the mission file - giving Zeus the ability to spawn the custom objects on-the-fly:
 ```
-// Define custom map objects for Ares to spawn.
+// In init.sqf - define custom map objects for Ares to spawn.
 [
     [
         "CH-146 Griffon Helicopter (Empty)",
