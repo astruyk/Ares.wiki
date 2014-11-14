@@ -26,17 +26,6 @@ The blocks of code that are executed can be anything, but should return an objec
 
 See the `Ares_CreateCustomMissionObject.sqf` file for further details. 
 
-# Using CAF_AG units with Zeus
-
-A script is provided in the 'extras' folder that can be used to automatically add some custom mission objects that will spawn some units from the CAF_AG (CAF Agressors) mod. These are provided as an example of how you might customize your mission to include objects and automate tasks that aren't normally part of Ares.
-
-In order to use the script, simply place it and the `Ares_CreateCustomMissionObject.sqf` files in the root directory of your mission and add the following line to the init.sqf file:
-```
-[] execVM "Ares_Add_CAF_AG_Units.sqf";
-```
-
-Note: This doesn't add full Zeus support for CAF_AG units, it simply allows you to spawn and delete them. They can be issued orders and have the Ares functions applied to them as normal, but you will likely still be unable to move them around using Zeus.
-
 # Converting copied object positions to Composition class formats
 
 ~~A javascript function is provided in the `ConvertSavedClipboardDataToComposition.html` file in the 'extras' folder.~~ Currently only found in the source tree in the [scripts](https://github.com/astruyk/Ares/blob/master/scripts/ConvertSavedClipboardDataToComposition.html) folder.
