@@ -24,7 +24,30 @@ The options "Blue Arrow" and "Pink Arrow" will now show up in the "Spawn Custom 
 
 The blocks of code that are executed can be anything, but should return an object or array of objects to be added to Zeus control after completion. Use an empty array (`[]`) if no objects need to be added.
 
-See the `Ares_CreateCustomMissionObject.sqf` file for further details. 
+A more practical example would be to use the modules to spawn custom-skinned helicopters where the skins are included in the mission file - giving Zeus the ability to spawn the custom objects on-the-fly:
+```
+// Define custom map objects for Ares to spawn.
+[
+    [
+        "CH-146 Griffon Helicopter (Empty)",
+        {
+            _vehicle = "I_Heli_light_03_F" createVehicle (_this select 0);
+            [[_vehicle, ["customSkins\CH146_0.paa"]], "JTF2_SetupCustomChopper", true, true] call BIS_fnc_MP;
+            _vehicle;
+        }
+    ],
+    [
+        "CH-148 Cyclone Helicopter (Empty)",
+        {
+            _vehicle = "I_Heli_Transport_02_F" createVehicle (_this select 0);
+            [[_vehicle, ["customSkins\CH148_0.paa", "customSkins\CH148_1.paa", "customSkins\CH148_2.paa"]], "JTF2_SetupCustomChopper", true, true] call BIS_fnc_MP;
+            _vehicle;
+        }
+    ]
+] execVM "Ares_CreateCustomMissionObject.sqf";
+```
+
+See the `Ares_CreateCustomMissionObject.sqf` file for further details.
 
 # Converting copied object positions to Composition class formats
 
