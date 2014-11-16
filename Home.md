@@ -69,10 +69,6 @@ When making bug reports please try to provide detailed repro steps and be sure t
 
 The roadmap for Ares is also tracked via [[milestones|https://github.com/astruyk/Ares/milestones]] on the issue tracker. Keep in mind things are often in flux and subject to change.
 
-# Old Versions
-
-Legacy versions are downloadable from the [[releases|https://github.com/astruyk/Ares/tree/master/releases]] folder.
-
 # Pre-release Versions
 
 You can download the latest bleeding-edge version of the mod before an official release by grabbing the files [[Directly from the depot|https://github.com/astruyk/Ares/tree/master/bin/%40Ares]] or by building the source from this depot yourself. **Use these files at your own risk. They will often contain bugs and partially-implemented features.**
