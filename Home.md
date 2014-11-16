@@ -7,7 +7,7 @@ Ares is designed to work with dedicated servers which may be running missions th
 This mod uses some code from other mods and game scripts. See the [[License]] page for details.
 
 # Latest version
-* [[Download Ares|https://github.com/astruyk/Ares/releases]]
+* [[Download The Latest Version Here|https://github.com/astruyk/Ares/releases]]
 
 Ares is also featured on:
 * [Official BIS Release Thread](http://forums.bistudio.com/showthread.php?185254-Ares-Modules-expanding-Zeus-functionality-Release-Thread)
