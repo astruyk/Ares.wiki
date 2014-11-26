@@ -14,6 +14,16 @@ Ares is also featured on:
 * [Armaholic](http://www.armaholic.com/page.php?id=27286)
 * And available from [PlayWithSix](http://play.withsix.com/) by searching for '@Ares'
 
+# Tutorial Videos
+Quick videos of how to use the modules included in 1.0.0.
+* [Arsenal](https://www.youtube.com/watch?v=4bsgxuYlGSU&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=1)
+* [Reinforcements](https://www.youtube.com/watch?v=Zif3J7qwhTY&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=2)
+* [Utils](https://www.youtube.com/watch?v=ZLEC3aDTXKo&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=3)
+* [Behaviours](https://www.youtube.com/watch?v=UrmLMrnQqPM&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=4)
+* [Save and Load](https://www.youtube.com/watch?v=Bud_spEwjEQ&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=5)
+* [Equipment](https://www.youtube.com/watch?v=3DrNWgCyAZs&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=6)
+* [Teleport](https://www.youtube.com/watch?v=mwmDTFp0gWo&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=7)
+
 # Quick Feature List
 * New [[Compositions]] introducing many more pre-created bases and obstacles for use in your missions.
 * Expanded control over unit behaviours and equipment including:
@@ -36,30 +46,14 @@ Ares is also featured on:
 
 See the full list of modules [[here|Modules]].
 
-# Using Ares
-
-Quick videos of how to use the modules included in 1.0.0.
-* [Arsenal](https://www.youtube.com/watch?v=4bsgxuYlGSU&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=1)
-* [Reinforcements](https://www.youtube.com/watch?v=Zif3J7qwhTY&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=2)
-* [Utils](https://www.youtube.com/watch?v=ZLEC3aDTXKo&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=3)
-* [Behaviours](https://www.youtube.com/watch?v=UrmLMrnQqPM&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=4)
-* [Save and Load](https://www.youtube.com/watch?v=Bud_spEwjEQ&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=5)
-* [Equipment](https://www.youtube.com/watch?v=3DrNWgCyAZs&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=6)
-* [Teleport](https://www.youtube.com/watch?v=mwmDTFp0gWo&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=7)
-
-**Note:** Only the player who is playing as Zeus needs to run the @Ares mod. Other clients and the server do not need to run anything special.
-
-Most of the new functionality is available from the 'Modules' menu in Zeus (new categories indicated by the Ares icon):
-
+# General Tips
+* Only the player who is playing as Zeus needs to run the @Ares mod. Other clients and the server do not need to run anything to take advantage of Ares.
+* Most of the new functionality is available from the 'Modules' menu in Zeus (new categories indicated by the Ares icon):
 ![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_Modules_Menus.jpg)
+* Check out the [[Modules]] wiki page for more details on how to use the specific features found here.
 
-Check out the [[Modules]] wiki page for more details on how to use the specific features found here.
-
-There are also a number of compositions made for easy placement in game:
-
-![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_Compositions_Menu.png)
-
-More details on these are available from the [[Compositions]] wiki page.
+# Compositions
+There are also a number of compositions made for easy placement in game. More details on these are available from the [[Compositions]] wiki page.
 
 # Help / Bug Reporting
 
