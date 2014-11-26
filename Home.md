@@ -49,7 +49,9 @@ See the full list of modules [[here|Modules]].
 # General Tips
 * Only the player who is playing as Zeus needs to run the @Ares mod. Other clients and the server do not need to run anything to take advantage of Ares.
 * Most of the new functionality is available from the 'Modules' menu in Zeus (new categories indicated by the Ares icon):
+
 ![](https://github.com/astruyk/Ares/blob/master/wiki/images/Ares_Modules_Menus.jpg)
+
 * Check out the [[Modules]] wiki page for more details on how to use the specific features found here.
 
 # Compositions
