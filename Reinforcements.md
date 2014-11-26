@@ -48,3 +48,8 @@ Once you place the 'Spawn Units' module you will be shown a dialog. From here yo
   * Nearest - The RP closest to the LZ will be chosen
   * Farthest - The RP farthest from the LZ will be chosen
   * Least Used - The RP that has had the least number of units head to it already will be chosen
+* Unit Behaviour - determines the default disposition and speed of a unit after unloading
+  * Default - The default arma unit behaviour (fast movement with weapons down).
+  * Relaxed - Units will walk casually with their weapons down in an unaware state.
+  * Cautious - Units will hold their weapons up and move slowly.
+  * Combat - Units will move as if expecting a hot LZ.
