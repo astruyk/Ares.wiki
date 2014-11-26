@@ -49,6 +49,38 @@ A more practical example would be to use the modules to spawn custom-skinned hel
 
 See the `Ares_CreateCustomMissionObject.sqf` file for further details.
 
+# Defining custom reinforcement pools
+
+Two example scripts are provided to illustrate how to define custom unit pools that will be added to Ares. As of 1.1.0 the only way to do this is by modifying the `Ares_Reinforcement_Mission_Unit_Pools` variable. The values here will be combined with the existing core unit pools and will be available (if the required mod is loaded) through the drop-down menu as normal.
+
+Two examples are provided that each add two new unit pools for specific mods:
+* CFB_Skins
+* RHS
+
+A minimal definition of a new unit pool that defines single custom vehicle and a single unit would be something like this:
+```
+Ares_Reinforcement_Mission_Unit_Pools pushBack
+	[
+		"My Custom Units", // Name of the faction
+		west, // The side of the faction
+		"My_Mod_CfgPatches_Classname", // The name of the root class for the addon that defines these units (must exist or the side will not show up). Use "" to always show.
+		["MyLightTruck"], // Scouts and unarmed light vehicles
+		[], // Armed light vehicles
+		[], // Dedicated troop trucks
+		[], // Armed + Armored Troop Transports
+		[], // Unarmed helicopters
+		[], // Armed helicopters
+		[], // Unarmed boats
+		[], // Armed boats
+		[
+			// Squad setups to load into vehicles. Note - these may get truncated to fit into empty spaces or small vehicles.
+			["My_Custom_Soldier_Classname"]
+		]
+	];
+```
+
+See the [[Reinforcements]] section for details on reinforcements.
+
 # Converting copied object positions to Composition class formats
 
 ~~A javascript function is provided in the `ConvertSavedClipboardDataToComposition.html` file in the 'extras' folder.~~ Currently only found in the source tree in the [scripts](https://github.com/astruyk/Ares/blob/master/scripts/ConvertSavedClipboardDataToComposition.html) folder.
