@@ -58,7 +58,7 @@ All of the units in the group will move towards the nearest building and begin t
 * Applies To: AI Units
 * Affects: Single Unit
 
-The selected unit will leave his group, join the civilian side, shoulder his weapon and surrender by placing his hands behind his head. If a player gets close enough they will see an action to 'Secure' the unit. A secured unit will have his weapon removed and will sit on the ground. As of V.1.1.0 they will also have an option to 'Release' a surrendered unit. A released unit will rejoin their original side and re-equip their weapon.
+The selected unit will leave his group, join the civilian side, shoulder his weapon and surrender by placing his hands behind his head. If a player gets close enough they will see an action to 'Secure' the unit. A secured unit will have his weapon removed and will sit on the ground. As of V.1.1.0 they will also have an option to 'Release' a surrendered unit. A released unit will rejoin their original side and re-equip their weapon (possibly becoming hostile or assisting the players depending on their original side).
 
 **Note**:
 * Units that are surrendered but not secured are limited in what they can do when remote controlled by Zeus (i.e. you can only look around but cannot move the unit).
