@@ -59,6 +59,12 @@ Two examples are provided that each add two new unit pools for specific mods:
 
 A minimal definition of a new unit pool that defines single custom vehicle and a single unit would be something like this:
 ```
+// Prevent stomping on any other existing mission definitions
+if (isNil "Ares_Reinforcement_Mission_Unit_Pools") then
+{
+	Ares_Reinforcement_Mission_Unit_Pools = [];
+};
+
 Ares_Reinforcement_Mission_Unit_Pools pushBack
 	[
 		"My Custom Units", // Name of the faction
