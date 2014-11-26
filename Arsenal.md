@@ -2,8 +2,6 @@ This section allows you to add or modify arsenal layouts for containers as well 
 
 Note: It appears that as of Arma 1.34 you can no longer edit the virtual items on non-ammobox objects. You can still use Ares to add/remove items from the boxes with copy/paste but will not be able to edit the contents afterwards.
 
-[Tutorial Video](https://www.youtube.com/watch?v=4bsgxuYlGSU&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=1)
-
 # Add All ...
 * Usable On: Any empty object that can have a virtual items added to it.
 
