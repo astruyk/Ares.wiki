@@ -85,6 +85,10 @@ Ares_Reinforcement_Mission_Unit_Pools pushBack
 	];
 ```
 
+This could technically be done any time during the mission, but must be executed locally on the machine running Ares. The example files are intended to be run from the init.sqf like this:
+```
+[] execVM "Ares_AddCfbReinforcementPools.sqf";
+```
 See the [[Reinforcements]] section for details on reinforcements.
 
 # Converting copied object positions to Composition class formats
