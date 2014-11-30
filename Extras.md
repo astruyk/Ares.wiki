@@ -53,11 +53,11 @@ See the `Ares_CreateCustomMissionObject.sqf` file for further details.
 
 Two example scripts are provided to illustrate how to define custom unit pools that will be added to Ares. As of 1.1.0 the only way to do this is by modifying the `Ares_Reinforcement_Mission_Unit_Pools` variable. The values here will be combined with the existing core unit pools and will be available (if the required mod is loaded) through the drop-down menu as normal.
 
-Two examples are provided that each add two new unit pools for specific mods:
+Two examples are provided in the ['extras'](https://github.com/astruyk/Ares/tree/master/bin/%40Ares/extras) folder in the mod download that each add two new unit pools for specific mods:
 * CFB_Skins
 * RHS
 
-A minimal definition of a new unit pool that defines single custom vehicle and a single unit would be something like this:
+To define your own unit pools a minimal definition of a new unit pool that defines single custom vehicle and a single unit would be something like this:
 ```
 // Prevent stomping on any other existing mission definitions
 if (isNil "Ares_Reinforcement_Mission_Unit_Pools") then
@@ -88,6 +88,7 @@ Ares_Reinforcement_Mission_Unit_Pools pushBack
 This could technically be done any time during the mission, but must be executed locally on the machine running Ares. The example files are intended to be run from the init.sqf like this:
 ```
 [] execVM "Ares_AddCfbReinforcementPools.sqf";
+[] execVM "Ares_AddRhsReinforcementPools.sqf";
 ```
 See the [[Reinforcements]] section for details on reinforcements.
 
