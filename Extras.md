@@ -92,6 +92,16 @@ This could technically be done any time during the mission, but must be executed
 ```
 See the [[Reinforcements]] section for details on reinforcements.
 
+## Using the example reinforcement pools
+
+If you just want to use the example reinforcement pools as-is all you need to do is:
+* Copy the `Ares_AddRhsReinforcementPools.sqf` file (or the file for whichever unit pools you want to add) into the root of your mission directory. This is the same directory that the `mission.sqm` file is located.
+* Open your `init.sqf` file for the mission (if none exists you can just create a new text file with that name) and add the following:
+```
+[] execVM "Ares_AddRhsReinforcementPools.sqf";
+```
+That's it! When you run Ares (with the necessary mod enabled of course) you should have the new units available.
+
 # Converting copied object positions to Composition class formats
 
 ~~A javascript function is provided in the `ConvertSavedClipboardDataToComposition.html` file in the 'extras' folder.~~ Currently only found in the source tree in the [scripts](https://github.com/astruyk/Ares/blob/master/scripts/ConvertSavedClipboardDataToComposition.html) folder.
