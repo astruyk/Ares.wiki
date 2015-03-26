@@ -24,6 +24,8 @@ if (isClass (configFile >> "CfgPatches" >> "Ares")) then
 
 The registration must happen locally on machines that you want to add the new module on.
 
+Take a look at the [scripts](https://github.com/astruyk/Ares/tree/master/src/addons/ares_zeusExtensions/scripts) directory in the source tree for full shipping examples.
+
 # Defining custom reinforcement pools
 
 Two example scripts are provided to illustrate how to define custom unit pools that will be added to Ares. As of 1.1.0 the only way to do this is by modifying the `Ares_Reinforcement_Mission_Unit_Pools` variable. The values here will be combined with the existing core unit pools and will be available (if the required mod is loaded) through the drop-down menu as normal.
