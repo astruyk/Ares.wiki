@@ -1,53 +1,27 @@
 There are some extra scripts provided to help with some advanced tasks when using Zeus. 
 
-# Creating Custom Mission Objects
+# Defining Custom Modules
 
-Ares provides some functionality for mission makers to add custom commands to Ares to allow Zeus units to perform special tasks by defining a name and a block of code to be executed. The block of code can be anything, and since it is part of the mission file itself it can be used to interact with objects that Ares might not normally know about.
-
-For example, you might:
-* Spawn vehicles with custom map-specific skins
-* Trigger special events in the mission
-* Spawn special mission-specific units or groups
-* ... etc.
-
-In order to define custom mission objects, a helper script has been provided: `Ares_CreateCustomMissionObject.sqf`
-
-As an example, you might place the following in the 'init.sqf' of your mission to allow Ares to spawn blue and pink arrow objects that normally cannot be spawned through Zeus:
+As of 1.6.0 Ares allows mission designers to add custom modules to the Zeus menu that runs whatever code they want in a few lines of code. All they need to do is call a function that takes the module category, module name, and the code block to execute:
 ```
-[
-	["Blue Arrow", { "Sign_Arrow_Large_Blue_F" createVehicle (_this select 0) }],
-	["Pink Arrow", { "Sign_Arrow_Large_Pink_F" createVehicle (_this select 0) }]
-] execVM "Ares_CreateCustomMissionObject.sqf";
+["My Category", "My Module", { hint "Hello World!"; }] call Ares_fnc_RegisterCustomModule;
 ```
 
-The options "Blue Arrow" and "Pink Arrow" will now show up in the "Spawn Custom Mission Object" dialog when that module is dropped in the map.
+The code block is passed two parameters:
+* An Array: The location that the module was created at when dropped in the world (e.g. [10,10,10])
+* An Object: The object that the module was dropped on (or objNull if it was dropped in empty space)
+These parameters can be accessed by calling `_this select 0` or `_this select 1` in the code block (0 - position, 1 - object).
 
-The blocks of code that are executed can be anything, but should return an object or array of objects to be added to Zeus control after completion. Use an empty array (`[]`) if no objects need to be added.
-
-A more practical example would be to use the modules to spawn custom-skinned helicopters where the skins are included in the mission file - giving Zeus the ability to spawn the custom objects on-the-fly:
+An example of how this might be done in the init.sqf file of a mission is:
 ```
-// In init.sqf - define custom map objects for Ares to spawn.
-[
-    [
-        "CH-146 Griffon Helicopter (Empty)",
-        {
-            _vehicle = "I_Heli_light_03_F" createVehicle (_this select 0);
-            [[_vehicle, ["customSkins\CH146_0.paa"]], "JTF2_SetupCustomChopper", true, true] call BIS_fnc_MP;
-            _vehicle;
-        }
-    ],
-    [
-        "CH-148 Cyclone Helicopter (Empty)",
-        {
-            _vehicle = "I_Heli_Transport_02_F" createVehicle (_this select 0);
-            [[_vehicle, ["customSkins\CH148_0.paa", "customSkins\CH148_1.paa", "customSkins\CH148_2.paa"]], "JTF2_SetupCustomChopper", true, true] call BIS_fnc_MP;
-            _vehicle;
-        }
-    ]
-] execVM "Ares_CreateCustomMissionObject.sqf";
+if (isClass (configFile >> "CfgPatches" >> "Ares")) then
+{
+	// Ares is loaded, register the custom module.
+	["My Category", "My Module", { hint "Hello World!"; }] call Ares_fnc_RegisterCustomModule;
+};
 ```
 
-See the `Ares_CreateCustomMissionObject.sqf` file for further details.
+The registration must happen locally on machines that you want to add the new module on.
 
 # Defining custom reinforcement pools
 
