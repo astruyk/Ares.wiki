@@ -11,7 +11,7 @@ The code block is passed two parameters:
 * An Array: The location that the module was created at when dropped in the world (e.g. [10,10,10])
 * An Object: The object that the module was dropped on (or objNull if it was dropped in empty space)
 
-These parameters can be accessed by calling `_this select 0` or `_this select 1` in the code block (0 - position, 1 - object).
+These parameters can be accessed by calling `_this select 0` (for the position) or `_this select 1` (for the object under the cursor) in the code block.
 
 An example of how this might be done in the init.sqf file of a mission is:
 ```
