@@ -78,13 +78,3 @@ If you just want to use the example reinforcement pools as-is all you need to do
 [] execVM "Ares_AddRhsReinforcementPools.sqf";
 ```
 That's it! When you run Ares (with the necessary mod enabled of course) you should have the new units available.
-
-# Converting copied object positions to Composition class formats
-
-~~A javascript function is provided in the `ConvertSavedClipboardDataToComposition.html` file in the 'extras' folder.~~ Currently only found in the source tree in the [scripts](https://github.com/astruyk/Ares/blob/master/scripts/ConvertSavedClipboardDataToComposition.html) folder.
-
-Opening this file in your browser will present you with two text boxes. The data generated when using the Save/Load "Copy To Clipboard" module can be pasted in the upper box. When the button is pressed the same object configuration is generated in a format that is appropriate for use in a CfgGroups classes to define custom compositions.
-
-This makes it easy to use Ares to generate compositions for other mods or for submission as new compositions to include in Ares itself.
-
-Note: It is important to use the same version as was used to generate the clipboard data - otherwise changes to the clipboard data format may break the conversion tool.
