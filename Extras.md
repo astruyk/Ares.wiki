@@ -78,3 +78,9 @@ If you just want to use the example reinforcement pools as-is all you need to do
 [] execVM "Ares_AddRhsReinforcementPools.sqf";
 ```
 That's it! When you run Ares (with the necessary mod enabled of course) you should have the new units available.
+
+## Disabling 'Execute Code' modules
+If there is a concern that the ability to execute arbitrary code on the client's machine will be misused (i.e. in a public unmoderated setting), it is possible to disable these modules by defining the following variable in the mission namespace (for example in the init.sqf for the mission):
+```
+Ares_Allow_Zeus_To_Execute_Code = false;
+```
