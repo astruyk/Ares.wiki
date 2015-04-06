@@ -1,3 +1,5 @@
+*** THIS METHOD IS DEPRECATED AND WILL BE REMOVED IN 1.8.0 ***
+
 These modules make it possible to save zeus-placed structures to and from the clipboard for re-use later. Typically the saved text will be saved in a text file on the user's computer and pasted in later (or in a different mission).
 
 # Copy To Clipboard
@@ -26,8 +28,3 @@ This is most frequently used if you want to save and load a complicated base tha
 
 Note: Make sure there is nothing in their original positions before using this!
 
-# Converting Saved Data To Composition Format
-
-You can use the following script to convert saved layout info into a format that is compatible with Addon cfgGroups entries for adding compositions to a mod (you'll have to save it locally to use):
-
-https://github.com/astruyk/Ares/blob/master/wiki/ConvertSavedClipboardDataToComposition.html
