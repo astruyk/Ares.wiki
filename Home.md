@@ -15,7 +15,9 @@ Ares is also featured on:
 * And available from [PlayWithSix](http://play.withsix.com/) by searching for '@Ares'
 
 # Tutorial Videos
+
 * [V 1.1.0 - Feature Update Thread](https://www.youtube.com/watch?v=ecyV90-E2ZM)
+
 Quick videos of how to use the modules included in 1.0.0.
 * [Arsenal](https://www.youtube.com/watch?v=4bsgxuYlGSU&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=1)
 * [Reinforcements](https://www.youtube.com/watch?v=Zif3J7qwhTY&list=PLwFVcj4B6G2JAc1weYsdVZWggX7ui9BzM&index=2)
