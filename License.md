@@ -7,5 +7,7 @@ Ares integrates code or contains code based on the following mods or scripts:
     * http://www.armaholic.com/page.php?id=26343
 * JTD Building Search Script (by TRexian)
     * http://www.armaholic.com/page.php?id=13130
+* Artillery Fire Mission module (by Jason Miles from Gruppe Adler)
+    * http://www.gruppe-adler.de/
 
 Ares is provided without warranty. Use at your own risk.
