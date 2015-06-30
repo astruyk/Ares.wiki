@@ -33,6 +33,26 @@ This module causes the artillery unit to try to fire an artillery round at a cre
 **Note**
 * Fired shots do not queue up. Dropping a new 'Fire Artillery' module on a unit before they have completed the previous salvo will interrupt their firing and start the new salvo immediately.
 
+## Artillery Fire Mission
+* Applies to: AI units
+* Affects: All Units in a 150m radius
+
+This module can be used to issue more complex fire missions than the "Fire Artillery" command.
+
+How to use it:
+* Place artillery units like usual (mixed groups are possible now)
+* Select "Artillery Fire Mission" from the menu
+* Click anywhere near the artillery units (radius is 150m currently).
+* A dialog will pop up to let you choose which battery should fire.
+  * A battery is defined as "all units in the radius that are of the same type"
+* After confirming a second dialog will pop up. You can pick
+  * Number of guns (select box)
+  * Number of rounds (free form text box)
+  * Shell type (select box)
+  * Target X coordinates (free form text box. Expects grid coordinates)
+  * Target Y coordinates (free form text box. Expects grid coordinates)
+* After confirming this dialog the selected battery will fire with the selected number of guns at the specified location
+
 # Garrison Building
 * Applies To: AI Units
 * Affects: Group
