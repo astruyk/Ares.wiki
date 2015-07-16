@@ -1,10 +1,10 @@
 # Submitting Compositions
 
 If you want to build some generic compositions for Ares here are the steps to follow:
-#) Load up the VR map. (The VR map is perfectly flat and that avoids issues with objects getting placed up in the air when they are actually spawned).
-#) Build your base, roadblock, checkpoint, etc..
-#) Drop the 'Generate Mission SQF' module from the 'Save/Load' category and copy the resulting text to the clipboard.
-#) Create an issue here on GitHub with 'Composition: <your composition name>' in the title.
+1) Load up the VR map. (The VR map is perfectly flat and that avoids issues with objects getting placed up in the air when they are actually spawned).
+2) Build your base, roadblock, checkpoint, etc..
+3) Drop the 'Generate Mission SQF' module from the 'Save/Load' category and copy the resulting text to the clipboard.
+4) Create an issue here on GitHub with 'Composition: <your composition name>' in the title.
 ** If you would like you can include a category: 'Composition: <my category>/<your composition name>'.
 ** If you are submitting more than one composition at the same time that's OK. Just make sure to seperate the codeblocks appropriately.
 ** Please use markdown code blocks (each line of SQF indented by 4 spaces) so that it's easier to copy/paste the code from your issue.
