@@ -18,7 +18,7 @@ Some tips for making your compositions work well:
 * If you have side-specific units, consider making variations for your compositions for each side (e.g. 'NATO Roadblock', 'CSAT Roadblock', 'AAF Roadblock', etc...)
 * Do not include any units or structures from mods in the compositions - at this time only vanilla non-modded objects will be included in the compositions. DLC content is fine.
 
-# Developing Custom Modules
+# Adding New Functionality (Modules)
 
 All new modules should be created through the use of 'Custom Modules'. The basic workflow is something like this:
 
