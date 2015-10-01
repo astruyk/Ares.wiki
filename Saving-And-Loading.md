@@ -1,30 +1,29 @@
-# *** THIS METHOD IS DEPRECATED AND WILL BE REMOVED IN 1.8.0 ***
+# Saving And Loading
 
-These modules make it possible to save zeus-placed structures to and from the clipboard for re-use later. Typically the saved text will be saved in a text file on the user's computer and pasted in later (or in a different mission).
+# Using the 'Generate Mission SQF' module
+This module will, when dropped into the world, generate SQF code that can be used to re-build the mission later.
 
-# Copy To Clipboard
+The basic usage is:
 
-Copies all objects in a 500m radius to the clipboard in a format that is appropriate for pasting later. This can be pasted into a text file on the user's computer to make it possible to quickly create re-usable objects.
+1. Setup your mission by placing objects using the normal Zeus tools.
+1. Drop the 'Generate Mission SQF' module into the world in the mission area.
+1. Choose the options for which objects to save (see below for details) and choose 'OK'.
+1. Copy the text from the resulting dialog box into your clipboard (selecting the text and using CTRL-C).
+1. (optional) Save the copied SQF to a text file on your computer to ensure it's kept safe.
 
-The location where this module is dropped determines the anchor point when pasting into a new position.
+Typically you will want to re-generate the mission at a later time:
 
-**Note**:
-* Most state is lost when saving an object (e.g. damage, special variables, etc..).
-* Only structures and objects (no AI units) are saved.
+1. Place down the 'Util -> Execute Code (Server)' module
+2. Paste the SQF you copied into the code window.
 
-# Paste At New Position
+## Options
+* Radius - The size of the mission area to capture centered around the position the module was placed. Only objects within this area will actually be saved.
+* Include AI - Determines whether or not AI units (soldiers and crewed vehicles) will be included.
+* Include Empty Vehicles - Determines whether or not vehicles and static weapons that are not crewed should be included.
+* Include Objects - Determines whether objects that do not fall into the 'AI' or 'Empty Vehicles' categories should be captured. Typically this includes things like fortifications and buildings.
+* Include Markers - Determines whether or not map markers placed in the area should be included.
 
-Pastes a set of objects that were previously saved into a new position on the map. The objects are then editable using normal Zeus tools.
+## Other Applications
+The generated code does not rely on Ares being present at all, so it is safe to use in missions that aren't running it. If you want to, you can use the code into an .SQF file that is executed by the mission (make sure to run it only on the server if it's an MP mission!).
 
-This is most frequently used to place your own custom object sets in new places on the map.
-
-Note: Objects will currently retain their exact positioning relative to eachother from when they were copied. It may be necessary to tweak the appearance of some objects based on their new position because of things like static objects or terrain.
-
-# Paste At Original Position
-
-Pastes a set of objects that were previously saved into their original positions on the map, regardless of where this module is dropped. The objects are then editable using normal Zeus tools.
-
-This is most frequently used if you want to save and load a complicated base that is specifically tailored for a particular location on the map.
-
-Note: Make sure there is nothing in their original positions before using this!
-
+For example, you might want to generate a bunch of 'side missions' that are randomly spawned during your main mission on-the-fly - you can use this module to generate the code to spawn enemies and/or bases that you setup in zeus ahead of time without having to hand-code everything!
