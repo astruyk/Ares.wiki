@@ -29,16 +29,18 @@ All new modules should be created through the use of 'Custom Modules'. The basic
 5. Modify [registerBuildInCustomModules.sqf](https://github.com/astruyk/Ares/blob/master/src/addons/ares_zeusExtensions/scripts/registerBuiltInCustomModules.sqf) to include your new custom module.
 6. Rebuild the Ares addon.
 7. Check that your module appears and still functions.
+8. Submit your changes to the depot.
 
 This has a number of advantages over the traditional 'write code in the mod' approach:
 
 * You can develop and test all of your module logic in your test mission without having to re-compile the module every time. This means you don't have to quit arma, recompile the module, restart arma, restart your map, and then re-test for each script error you encounter. You can simply by restarting the mission after making the modifications to your .SQF file.
 * There is no need to update the (finicky) class structure and module definition headers when adding new code. You can simply drop the .SQF into the scripts folder and register it.
-* It is trivial to import custom modules that already exist, and to make modules available for older Ares versions if necessary (since they are all registered the same way a mission's custom modules would be).
+* It is trivial to import custom modules that already exist, and to make modules available for older Ares versions if necessary (since they are all registered the same way a mission's custom modules would be) or to re-package modules in the 'Extras' folder if they have special requirements.
 
 Tips:
 * Setup a custom 'whiteroom' mission on a couple maps that has Zeus setup, a single player spawn, and an init.sqf file. You can simply build your custom module in the .sqf file and then, when satisfied, move the code over to the Ares scripts folder.
-* Make sure to handle cases where users drop modules in empty space. If you want a module to be accepted it should be somewhat robust so that it doesn't cause errors in normal usage.
+* Make sure to handle common error cases (e.g. where users drops a module that needs to be placed on a unit into empty space). If you want a module to be accepted it should be somewhat robust so that it doesn't cause errors in normal usage.
 * Use the built-in Ares functions to help make UI and inform the user of things as necessary. Two of the most commonly used functions are:
-** [Ares_fnc_ShowZeusMessage](https://github.com/astruyk/Ares/blob/master/src/addons/ares_zeusExtensions/functions/fn_ShowZeusMessage.sqf) - shows a message to the zeus player.
-** [Ares_fnc_ShowChooseDialog](https://github.com/astruyk/Ares/blob/master/src/addons/ares_zeusExtensions/functions/fn_ShowChooseDialog.sqf) - Displays a dialog that lets the user choose between options.
+ * [Ares_fnc_ShowZeusMessage](https://github.com/astruyk/Ares/blob/master/src/addons/ares_zeusExtensions/functions/fn_ShowZeusMessage.sqf) - shows a message to the zeus player.
+ * [Ares_fnc_ShowChooseDialog](https://github.com/astruyk/Ares/blob/master/src/addons/ares_zeusExtensions/functions/fn_ShowChooseDialog.sqf) - Displays a dialog that lets the user choose between options.
+* Try to keep modules simple in scope, easy to use, and focused. Clear wording in UI and sensible defaults go a long way towards making things usable.
