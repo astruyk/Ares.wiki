@@ -15,6 +15,7 @@ Typically you will want to re-generate the mission at a later time:
 
 1. Place down the 'Util -> Execute Code (Server)' module
 2. Paste the SQF you copied into the code window.
+3. Choose 'OK' to execute the code.
 
 ## Options
 * Radius - The size of the mission area to capture centered around the position the module was placed. Only objects within this area will actually be saved.
