@@ -17,3 +17,13 @@ Some tips for making your compositions work well:
 * Don't include any live enemies or waypoints. These will not be included in the final compositions. Empty vehicles or fixed weapons are OK.
 * If you have side-specific units, consider making variations for your compositions for each side (e.g. 'NATO Roadblock', 'CSAT Roadblock', 'AAF Roadblock', etc...)
 * Do not include any units or structures from mods in the compositions - at this time only vanilla non-modded objects will be included in the compositions. DLC content is fine.
+
+# Developing Custom Modules
+
+All new modules should be created through the use of 'Custom Modules'. The basic workflow is something like this:
+
+1. Come up with an idea for a thing you want to Add to Ares.
+2. Generate a custom module to do the work it in a test mission (see https://github.com/astruyk/Ares/wiki/Extras#defining-custom-modules)
+3. Debug and test your module
+4. When satisfied with the behaviour, copy the module into the ['Ares/src/addons/ares_zeusExtensions/scripts/...'](https://github.com/astruyk/Ares/tree/master/src/addons/ares_zeusExtensions/scripts) folder with an appropriate filename.
+5. Modify [registerBuildInCustomModules.sqf](https://github.com/astruyk/Ares/blob/master/src/addons/ares_zeusExtensions/scripts/registerBuiltInCustomModules.sqf) to include your new custom module
