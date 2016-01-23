@@ -8,7 +8,7 @@ This mod uses some code from other mods and game scripts. See the [[License]] pa
 
 As of V.1.8.0 Ares requires @CBA_A3 for some functionality. Please ensure it is running alongside @Ares if you are using Zeus. Clients that aren't running @Ares (e.g. non-zeus players) do not need to run @CBA_A3.
 
-You can download the latest version of CBA from the developer website here: https://github.com/CBATeam/CBA_A3/releases
+You can download the latest version of CBA from the developer website here: https://github.com/CBATeam/CBA_A3/releases/latest
 
 # Latest version
 * [[Download The Latest Version Here|https://github.com/astruyk/Ares/releases]]
